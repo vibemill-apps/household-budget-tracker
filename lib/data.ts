@@ -166,3 +166,4 @@ export const newsData: NewsItem[] = [
   },
 ];
 // nudge
+// adjust
