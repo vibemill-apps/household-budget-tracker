@@ -165,3 +165,4 @@ export const newsData: NewsItem[] = [
     statLabel: 'Wage gap vs national'
   },
 ];
+// nudge
